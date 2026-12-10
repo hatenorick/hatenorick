@@ -2,9 +2,10 @@
 
 
 <p align="center">
-<a href="https://visitorbadge.io/status?path=hatenorick"><img src="https://api.visitorbadge.io/api/visitors?path=hatenorick&label=(%C2%AC%60%E2%80%B8%C2%B4%C2%AC)&labelColor=%23ffcf7e&countColor=%23ffcf7d" /></a>
+<a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fhatenorick"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fhatenorick&label=%F0%9F%95%B7%20%F0%9F%95%B8&labelColor=%23ea4aaa&countColor=%23ea4aaa&style=flat-square" /></a>
 
 <p align="center">
-<img width="500" height="281" alt="#evil morty no Tumblr" src="https://github.com/user-attachments/assets/a1e36d3c-8e84-4a8a-a1b8-856c3a2e67b7" />
+  <img width="498" height="286" alt="64f307ab1cd60f22067a07fde092b63e" src="https://github.com/user-attachments/assets/353dd71c-63c9-4383-ba25-509bbc23006a" />
+
 
 
