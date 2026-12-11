@@ -7,5 +7,5 @@
 <p align="center">
   <img width="498" height="286" alt="64f307ab1cd60f22067a07fde092b63e" src="https://github.com/user-attachments/assets/353dd71c-63c9-4383-ba25-509bbc23006a" />
 
-
-
+<p align="center">
+ <a href="https://https://mi1esm0rales.straw.page/">straw</a> 
